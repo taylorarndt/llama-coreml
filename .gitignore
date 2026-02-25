@@ -1,0 +1,18 @@
+# Model weights (too large for GitHub)
+llama-3.2-1b-hf/
+*.mlpackage/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
